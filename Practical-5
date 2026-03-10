@@ -1,0 +1,46 @@
+<html>
+<title>practical 05</title>
+<body background="photu.jpg">
+<h1 align="center"><b>RESUME</b></h1>
+<h1>Name : Dikshika Prashant Gharad</h1>
+<h2>Email : dikshikag.cse25@sbjit.edu.in</h2>
+<img src="img.jpg" height="200" width="200" align="right">
+<hr width="100%">
+<h2>Education Details</h2>
+<table border="2">
+<tr>
+<th>Sr.No.</th>
+<th>Qualification</th>
+<th>marks</th>
+</tr>
+<tr>
+<td>1</td>
+<td>SSC</td>
+<td>84.00%</td>
+</tr>
+<tr>
+<td>2</td>
+<td>HSC</td>
+<td>74.55%</td>
+</tr>
+</table>
+<h2>Technical Skills</h2>
+<ul>
+<li>C</li>
+<li>C++</li>
+<li>HTML</li>
+</ul>
+<h2>Internship</h2>
+<ul>
+<li>Fresher</li>
+</ul>
+<ul>
+<li>Name : Dikshika Prashant Gharad</li>
+<li>Email : dikshikag.cse25@sbjit.edu.in</li>
+<li>Age : 19</li>
+<li>Contact No. - 9307462911</li>
+</ul>
+<hr width=100%>
+<h4>Place:Nagpur</h4>
+<h4 align="right">Sign</h4>
+</html>
